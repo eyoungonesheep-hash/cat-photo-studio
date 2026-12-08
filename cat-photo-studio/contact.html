@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lei - CCT360 Project 2 — Contact</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="alert alert-light rounded-0 mb-0 text-center small" role="note">CCT360 coursework · Fictional studio concept · No live bookings</div>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="media/image/logo.png" alt="Cat Photography logo" class="logo-img me-2"/><span class="fw-bold">Little Paws Studio</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="portfolioDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Portfolio</a>
+            <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+              <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+              <li><a class="dropdown-item" href="journal.html">Cat Blog</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-4 contact-header">
+    <div class="container">
+      <h1 class="h2 mb-2">Get in Touch</h1>
+      <p class="text-muted mb-0">Share a bit about your cat and the session you are interested in. I will reply with dates, pricing details, and preparation tips.</p>
+    </div>
+  </header>
+
+  <main class="py-4">
+    <div class="container">
+      <div class="row g-4">
+        <section class="col-lg-5">
+          <h2 class="h4 mb-3">Booking Information</h2>
+          <p class="mb-2">Please fill out the form with as much detail as you can. It helps me plan lighting, props, and timing that match your cat’s personality.</p>
+          <ul class="mb-3">
+            <li>Studio sessions are available on weekends and selected evenings.</li>
+            <li>Home lifestyle sessions are available within the Greater Toronto Area.</li>
+            <li>You will receive a reply within 2–3 business days.</li>
+          </ul>
+          <p class="small text-muted mb-0">This form is a front-end demonstration. It sends no message and creates no booking.</p>
+        </section>
+
+        <section class="col-lg-7">
+          <div class="card contact-card border-0 shadow-sm">
+            <div class="card-body">
+              <h2 class="h4 mb-3">Contact Form</h2>
+              <form class="needs-validation" novalidate>
+                <div class="mb-3">
+                  <label for="clientName" class="form-label">Your Name</label>
+                  <input type="text" class="form-control" id="clientName" name="clientName" placeholder="Enter your full name" required/>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="clientEmail" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="clientEmail" name="clientEmail" placeholder="name@example.com" required/>
+                  <div class="invalid-feedback">Please provide a valid email address.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="catName" class="form-label">Cat’s Name</label>
+                  <input type="text" class="form-control" id="catName" name="catName" placeholder="What is your cat called?" required/>
+                  <div class="invalid-feedback">Please tell me your cat’s name.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="sessionType" class="form-label">Preferred Session Type</label>
+                  <select class="form-select" id="sessionType" name="sessionType" required>
+                    <option value="">Select a session</option>
+                    <option value="studio">Studio Portrait</option>
+                    <option value="home">Home Lifestyle</option>
+                    <option value="play">Play Session</option>
+                    <option value="unsure">Not sure yet</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose a session type.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="sessionDate" class="form-label">Preferred Date<span class="ms-1" data-bs-toggle="tooltip" title="Exact dates are flexible. This just helps with planning.">?</span></label>
+                  <input type="date" class="form-control" id="sessionDate" name="sessionDate" required/>
+                  <div class="invalid-feedback">Please select a preferred date.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell me about your cat, their personality, and any ideas you have for the photos." required></textarea>
+                  <div class="invalid-feedback">Please add a short message.</div>
+                </div>
+
+                <div class="mb-3 form-check">
+                  <input type="checkbox" class="form-check-input" id="consentCheck" required/>
+                  <label class="form-check-label" for="consentCheck">I understand this is a student portfolio project and my message will not create a formal booking contract.</label>
+                  <div class="invalid-feedback">Please confirm you understand the project context.</div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+              <p id="form-status" class="mt-3 mb-0" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <footer class="py-4 border-top bg-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small text-muted"><span id="year"></span> Little Paws Cat Photography.</p>
+      <p class="mb-0 small text-muted">CCT360 — Project 2 - Lei Fan</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+
+    const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+    tooltipTriggerList.forEach(function(el){new bootstrap.Tooltip(el);});
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    (function(){
+      const forms = document.querySelectorAll(".needs-validation");
+      Array.prototype.slice.call(forms).forEach(function(form){
+        form.addEventListener("submit",function(event){
+          event.preventDefault();
+          if(!form.checkValidity()){
+            event.preventDefault();
+            event.stopPropagation();
+          }
+          form.classList.add("was-validated");
+          document.getElementById("form-status").textContent = form.checkValidity() ? "Demo complete. No message was sent and no booking was created." : "Please complete the required fields.";
+        },false);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lei - CCT360 Project 2 — Home</title>
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="alert alert-light rounded-0 mb-0 text-center small" role="note">CCT360 coursework · Fictional studio concept · No live bookings</div>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="media/image/logo.png" alt="Cat Photography logo" class="logo-img me-2"
+        /> <span class="fw-bold">Little Paws Studio</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"
+      > <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+
+          <!-- Dropdown Portfolio Component -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="portfolioDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Portfolio
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+              <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+              <li><a class="dropdown-item" href="journal.html">Cat Blog</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="resume.html">Resume</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+      <!-- Text Block -->
+        <div class="col-lg-6">
+          <p class="text-uppercase small text-muted mb-2">Cat Photography Portfolio</p>
+          <h1 class="display-5 fw-bold hero-title">
+            Capturing tiny whiskers and big cuuuuteeeee!
+          </h1>
+          <p class="lead mb-4">
+            Little Paws Studio specializes in cat photography, using natural light,
+            gentle handling, and patience to bring out each cat’s unique charm.
+          </p>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="gallery.html" class="btn btn-primary btn-lg" data-bs-toggle="tooltip" data-bs-placement="bottom" title="See my favorite portraits">
+              View Gallery
+            </a>
+
+            <a href="contact.html" class="btn btn-outline-secondary btn-lg"> 
+            Book a Session
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="col-lg-6 mt-4 mt-lg-0">
+          <div class="hero-image-wrapper">
+            <img src="media/image/cover.jpg" alt="Cat lying in floor" class="img-fluid rounded shadow hero-img"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Grid and cards -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Why Choose Little Paws?</h2>
+      <p class="text-center text-muted mb-5">
+        A gentle, cat-friendly workflow designed to keep even shy or energetic cats comfortable.
+      </p>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 cat-card text-center">
+            <div class="card-body">
+              <h3 class="h5 card-title mb-3">Cat-Friendly Studio</h3>
+              <p class="card-text">
+                Quiet setups, toys, and scratching posts help cats relax and explore naturally.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 cat-card text-center">
+            <div class="card-body">
+              <h3 class="h5 card-title mb-3">Soft Natural Light</h3>
+              <p class="card-text">
+                Gentle lighting emphasizes fur texture and expressive eyes without overwhelming them.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 cat-card text-center">
+            <div class="card-body">
+              <h3 class="h5 card-title mb-3">Patience-First Approach</h3>
+              <p class="card-text">
+                Extra shoot time allows cats to settle, play, and reveal their personalities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Video Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="section-title mb-3">Behind the Lens</h2>
+          <p class="mb-3">
+            Every kitten receives excellent care at the studio. Our resident model cat, Mr. Cat, does a great job setting the mood, always helping the other cats settle into their surroundings quickly. The studio's lighting and procedures are designed to keep the cats comfortable.
+          </p>
+          <ul class="mb-3">
+            <li>Calm tone and slow movements help reduce stress</li>
+            <li>Softboxes and diffusers create gentle, natural light</li>
+            <li>Play-based posing captures authentic expressions</li>
+          </ul>
+        </div>
+
+        <!-- Video -->
+        <div class="col-lg-6">
+          <div class="ratio ratio-16x9 rounded shadow overflow-hidden">
+            <video src="media/video/1.mp4" controls preload="metadata">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-5 bg-soft">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-lg-8">
+          <h2 class="h3 mb-2">Ready to give your cat a portrait session?</h2>
+          <p class="mb-0">
+            Send me a few photos of your cat, and I will recommend session types and lighting options.
+          </p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="contact.html" class="btn btn-primary btn-lg">
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--  Footer  -->
+  <footer class="py-4 border-top bg-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small text-muted">
+        <span id="year"></span> Little Paws Cat Photography.
+      </p>
+      <p class="mb-0 small text-muted">
+        CCT360 — Project 2 - Lei Fan
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Enable tooltips + dynamic year -->
+  <script>
+    // Tooltips
+    const tooltipTriggerList = [].slice.call(
+      document.querySelectorAll('[data-bs-toggle="tooltip"]')
+    );
+    tooltipTriggerList.forEach(function (tooltipTriggerEl) {
+      new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
